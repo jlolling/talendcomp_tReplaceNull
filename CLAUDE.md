@@ -11,7 +11,7 @@ User-facing behaviour and parameters are described in the manuals in `doc/`.
 mvn clean install                      # test, assemble component(s), copy them to ${custom_component_folder}
 ```
 
-No compiler level set in the pom (Maven default); `cimt-talendcomp-maven-plugin` 5.0: the components are assembled in the phase `install`, `mvn package` only builds the jar. `custom_component_folder` is defined in `~/.m2/settings.xml`.
+Java 17 (`release` in the compiler plugin, only used for the tests; needs Talend 8 or Talaxie); `cimt-talendcomp-maven-plugin` 5.0: the components are assembled in the phase `install`, `mvn package` only builds the jar. `custom_component_folder` is defined in `~/.m2/settings.xml`.
 
 ## Structure
 
